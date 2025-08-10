@@ -1,0 +1,625 @@
+Location,Price (INR),Customizable,Duration (Days),Max Star Rating,Trip Type,Trip Category,Hotel Star Type,Transfers,Sightseeing,Meals,Title
+Goa,7999,Yes,5,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,most reasonable goa
+Port Blair  Havelock,15599,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,fantastic andaman
+Mussoorie,10500,Yes,3,4,Short Trip,General,3,Yes,Yes,Yes,romantic mussoorie delhi
+Coorg,14500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,coorg
+Port Blair  Havelock,33200,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,best andaman sightseeing a refreshing getaway
+Manali,9500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,mesmerising manali trip chandigarh
+Munnar  Thekkady  Alleppey  Kochi,22000,Yes,6,5,Medium Trip,Honeymoon,3,Yes,Yes,Yes,hills houseboat munnar alleppey
+Calangute,9999,Yes,5,3,Medium Trip,Family,3,Yes,Yes,Yes,top holiday in goa an ideal vacation
+Rishikesh,2800,Yes,2,4,Short Trip,General,2,Yes,Yes,Yes,most affordable 1 night uttarakhand delhi
+Gangtok  Darjeeling,22000,Yes,5,4,Medium Trip,General,3,Yes,Yes,Yes,top 4 5 bestselling sikkim gangtok darjeeling
+Leh  Nubra Valley,21999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,best 5 night 6 day leh ladakh a fun filled vacay
+Gangtok  Lachung,22000,Yes,5,4,Medium Trip,Honeymoon,3,Yes,Yes,Yes,postcardperfect sikkim gangtok lachung
+Munnar  Thekkady  Alleppey,20048,Yes,5,5,Medium Trip,General,4,Yes,Yes,Yes,best selling kerala houseboat jungle safari
+Kaziranga  Shillong  Guwahati,24499,Yes,6,4,Medium Trip,General,3,Yes,Yes,Yes,go on an excursion to shillong to witness the best of natural attraction
+Munnar  Thekkady  Alleppey  Kochi,24279,Yes,6,5,Medium Trip,Family,4,Yes,Yes,Yes,top 5 6 kerala a refreshing getaway
+Goa,14500,Yes,3,5,Short Trip,General,3,Yes,Yes,Yes,exciting goa a perfect getaway
+Port Blair  Havelock,18990,Yes,5,4,Medium Trip,Family,2,Yes,Yes,Yes,discover our beautiful 4 5 andaman
+Gangtok  Lachung,22000,Yes,5,4,Medium Trip,Family,2,Yes,Yes,Yes,4 5 sikkim
+Shimla,9000,Yes,3,4,Short Trip,Honeymoon,2,Yes,Yes,Yes,best selling shimla a wonderful vacation
+Katra  Pahalgam  Srinagar  Gulmarg,24999,Yes,7,3,Medium Trip,Family,2,Yes,Yes,Yes,jammu kashmir
+Udaipur,6499,Yes,3,5,Short Trip,General,2,Yes,Yes,Yes,udaipur more than the just the city of lakes
+Coorg  Ooty  Kodaikanal,26142,Yes,7,4,Medium Trip,Honeymoon,4,Yes,Yes,Yes,an amazingly romantic
+Munnar  Thekkady  Alleppey  Kovalam,25460,Yes,7,5,Medium Trip,Family,3,Yes,Yes,Yes,idyllic kerala houseboat hills
+Coorg  Mysore,15417,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,adventurous holiday in coorg
+Ooty,16944,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,best 3n 4d ooty a romantic getaway
+Srinagar  Gulmarg  Pahalgam,23000,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,charming kashmir
+Cochin  Munnar,14571,Yes,4,5,Short Trip,Honeymoon,3,Yes,Yes,Yes,vibrant kochi munnar
+Guwahati  Shillong  Cherrapunjee,37499,Yes,7,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,pleasurable meghalaya
+Leh  Nubra Valley  Pangong,19999,Yes,5,4,Medium Trip,Family,2,Yes,Yes,Yes,lovely ladakh
+Jaipur  Bikaner  Jaisalmer  Jodhpur  Udaipur,68000,Yes,9,3,Long Trip,Family,3,Yes,Yes,Yes,colorful rajasthan
+Leh  Hunder,27999,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,best selling lehladakh
+Shimla  Manali  Dharamshala  Dalhousie,30000,Yes,9,4,Long Trip,Family,2,Yes,Yes,Yes,best 8 9 himachal a soothing getaway
+Gangtok  Kalimpong  Darjeeling,72122,Yes,7,4,Medium Trip,General,2,Yes,Yes,Yes,explore darjeeling gangtok the gem of northeast
+Port Blair  Havelock,23790,Yes,6,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,exotic andaman
+Port Blair  Havelock  Neil Island,22000,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,enjoy an island getaway with our andaman
+Manali,11500,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,breathtaking manali mumbai
+Manali,15500,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,summer special manali a superb romantic trip
+Port Blair  Havelock  Neil Island,26940,Yes,6,4,Medium Trip,General,4,Yes,Yes,Yes,divine andaman couple mumbai
+Leh,17999,Yes,5,5,Medium Trip,Honeymoon,2,Yes,Yes,Yes,blissful leh ladakh
+Darjeeling  Gangtok,45663,Yes,5,4,Medium Trip,Honeymoon,3,Yes,Yes,Yes,exotic gangtok darjeeling
+Manali  Kaza  Chandra Tal,30500,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,spiti adventure lovers
+Mussoorie  Jim Corbett  Nainital,17000,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,fascinating uttarakhand
+Port Blair  Havelock  Neil Island,17338,Yes,5,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,blissful andaman
+Lansdowne,3749,Yes,2,3,Short Trip,Family,3,Yes,Yes,Yes,idyllic lansdowne
+Port Blair,14819,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,port blair
+Munnar  Alleppey,13020,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,best selling alleppeymunnar kerala weekend
+Kochi  Munnar,15000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,charismatic kochi
+Darjeeling  Gangtok  Lachung,25000,Yes,6,4,Medium Trip,Honeymoon,3,Yes,Yes,Yes,magical darjeeling sikkim summer special
+Port Blair,15600,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,a blissful romantic to andaman island
+Port Blair  Havelock,19970,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,mystique andaman
+Goa,16199,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,best selling weeklong goa a funfilled vacay
+Pahalgam  Srinagar  Gulmarg,21500,Yes,6,5,Medium Trip,General,2,Yes,Yes,Yes,romantic escapade to kashmir
+Port Blair,12600,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,extravagant port blair sightseeing
+Ooty  Kodaikanal,25000,Yes,6,4,Medium Trip,Honeymoon,4,Yes,Yes,Yes,splendid kodaikanal
+Leh,17999,Yes,5,5,Medium Trip,Family,2,Yes,Yes,Yes,mesmerizing leh ladakh
+Mount Abu,4500,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,mesmeric mount abu
+Leh,19999,Yes,5,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,adventurous summer special ladakh
+Ooty,8539,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,best ooty a bracing escape in nature
+Srinagar,30500,Yes,5,4,Medium Trip,General,4,Yes,Yes,Yes,srinagar sonmarg pahalgam gulmarg
+Manali,8200,Yes,4,2,Short Trip,Honeymoon,2,Yes,Yes,Yes,luxurious trip to manali
+Shimla,12500,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,ecstatic shimla 4 night 5 day
+Leh,18999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,best selling ladakh 4 a funfilled holiday
+Jim Corbett,7219,Yes,2,4,Short Trip,Family,4,Yes,Yes,Yes,an adventurous trip to jim corbett national park
+Kochi,4800,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,mesmerizing getaway to kochi
+Gangtok,19176,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,bestranked gangtok
+Lansdowne,15750,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,mesmerising lansdowne
+Gangtok,18013,Yes,3,2,Short Trip,Family,2,Yes,Yes,Yes,gangtok
+Wayanad,8500,Yes,3,4,Short Trip,General,3,Yes,Yes,Yes,kerala wayanad weekend holiday
+Goa,11500,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,a goa full of fun n frolic
+Srinagar  Pahalgam  Gulmarg,29500,Yes,8,2,Long Trip,General,2,Yes,Yes,Yes,charming kashmir sightseeing
+Pelling,11119,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,astonishing pelling
+Manali,7500,Yes,3,4,Short Trip,Honeymoon,2,Yes,Yes,Yes,magical manali a dreamy getaway
+Port Blair  Havelock Island  Neil Island,18163,Yes,6,4,Medium Trip,General,3,Yes,Yes,Yes,amazing andaman
+Mahabaleshwar,6160,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,mahabaleshwar 1 night with amazing travel deals
+Gangtok  Lachen  Lachung  Darjeeling,62399,Yes,7,4,Medium Trip,General,3,Yes,Yes,Yes,gangtok lachung darjeeling summer special the north eastern bliss
+Munnar  Alleppey,15000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,trip to mesmerising munnar
+Udaipur,12000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,rajasthan
+Kodaikanal,12736,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best kodaikanal exclusive
+Gangtok  Kalimpong  Darjeeling,29692,Yes,6,4,Medium Trip,General,2,Yes,Yes,Yes,exhilarating gangtok kalimpong darjeeling trip in summer
+Ooty,11500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,ooty
+Leh  Nubra Valley  Pangong,22999,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,marvelous to leh
+Ranthambore,3999,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,exciting rajasthan
+Port Blair  Havelock,16800,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,check out our toprated andaman itinerary 4 a soulful vacay
+Goa,20999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,goa in summer
+Lonavala,19249,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,a romantic joyride with the best lonavala
+Rishikesh,2500,Yes,2,4,Short Trip,General,2,Yes,Yes,Yes,bestselling rishikesh uttarakhand tours a refreshing getaway
+Manali,10000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,fascinating manali ahmedabad
+Jaisalmer,7498,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,resounding rajasthan
+Alleppey,5000,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,catch the beauty of the setting sun in alleppey
+Ooty,9000,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,1 night romantic ooty getaway an unforgettable experience
+Rishikesh,3999,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,adventure packed rishikesh
+Ooty,14556,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,best selling ooty mysore a relaxing holiday
+Shillong  Guwahati,16499,Yes,5,4,Medium Trip,Family,2,Yes,Yes,Yes,lovely north east
+Alleppey,7840,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,charming alleppey
+Srinagar  Kargil  Leh  Nubra Valley,39999,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,best selling leh ladakh 6 7
+Jaisalmer,7500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,splendid jaisalmer
+Munnar,6000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,a blissful in munnar
+Goa,7000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,goa is all about sand sun sea
+Goa,9999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,bestselling goa trip friends
+Calangute,6999,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,glorious goa
+Manali,8000,Yes,4,2,Short Trip,Honeymoon,2,Yes,Yes,Yes,splendid himachal
+Ranthambore  Pushkar,7999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,stimulating rajasthan
+Manali,12000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,fantastic summer special trip to manali
+Kasol  Kheerganga,16000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,astounding kasol
+Manali,13000,Yes,4,4,Short Trip,Family,4,Yes,Yes,Yes,explore the himalayan highlands of manali with our
+Munnar  Alleppey,9092,Yes,3,5,Short Trip,General,3,Yes,Yes,Yes,exploring gods own country kerala
+Leh  Nubra Valley,23999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,magnificent leh sightseeing
+Leh  Pangong,18999,Yes,5,5,Medium Trip,Honeymoon,3,Yes,Yes,Yes,scintillating ladakh
+Munnar  Thekkady  Alleppey,14000,Yes,4,5,Short Trip,Honeymoon,3,Yes,Yes,Yes,reasonable munnar thekkady alleppey
+Dalhousie,16000,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,picturesque dalhousie
+Manali,11000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,most picked kullu manali rohtang pass
+Athirapally  Munnar  Alleppey  Kovalam  Trivandrum,28123,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,ecstatic athirapally
+Gangtok,13223,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,bestselling sightseeing vacation to gangtok
+Lansdowne,3000,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,best selling lansdowne a refreshing getaway in 2021
+Haridwar  Sitapur  Badrinath  Pipalkoti,25000,Yes,8,2,Long Trip,General,2,Yes,Yes,Yes,do dham yatra kedarnath badrinath
+Haridwar  Badrinath  Rudraprayag,9975,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,blissful badrinath
+Ooty,15417,Yes,4,3,Short Trip,General,3,No,Yes,Yes,ooty 4
+Goa,10000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,gorgeous goa kerala
+Shimla  Manali  Dharamshala  Dalhousie,23500,Yes,8,4,Long Trip,Honeymoon,2,Yes,Yes,Yes,best 7 8 himachal by cab an amazing experience
+Munnar  Thekkady,13167,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,mesmerizing kerala holiday weekend in munnar thekkady
+Gangtok  Lachen  Lachung  Darjeeling,34000,Yes,7,4,Medium Trip,General,3,Yes,Yes,Yes,admire the enchanting spellbinding places in sikkim
+Jodhpur  Jaisalmer,9999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,discover our ravishing 4 rajasthan vacation
+Gangtok  Darjeeling,15000,Yes,5,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,soulful darjeeling gangtok sikkim
+Darjeeling,9513,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,darjeeling
+Manali,8500,Yes,4,4,Short Trip,Family,2,Yes,Yes,Yes,4 paradisiacal himachal a peaceful trip
+Kumarakom  Thekkady  Munnar,15624,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,captivating thekkady
+Munnar  Alleppey,12880,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,a surreal escape to mesmerising destinations
+Jaipur  Pushkar  Ranthambore,19998,Yes,6,4,Medium Trip,Honeymoon,4,Yes,Yes,Yes,a memorable in awesome rajasthan
+Manali  Shimla,18143,Yes,6,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,himachal by volvo
+Munnar  Thekkady  Kochi,11760,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,visit kerala see astounding places
+Goa,7000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,goa
+Shimla  Manali,18000,Yes,6,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,best selling himachal delhi by volvo
+Ooty,14076,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,bestselling ooty
+Srinagar  Pahalgam  Gulmarg,19000,Yes,6,5,Medium Trip,Honeymoon,2,Yes,Yes,Yes,best selling kashmir
+Jaipur  Bikaner  Jaisalmer  Jodhpur,25000,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,bestselling 7 rajasthan memorable vacay
+Rishikesh,10500,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,adventureloaded rishikesh
+Lonavala,9900,Yes,2,4,Short Trip,General,4,Yes,Yes,Yes,1 night lonavala
+Srinagar  Gulmarg,15000,Yes,5,4,Medium Trip,Family,2,Yes,Yes,Yes,best selling kashmir
+Coorg,10369,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,trip to captivating coorg
+Port Blair  Havelock,33707,Yes,5,4,Medium Trip,General,4,Yes,Yes,Yes,exhilarating andaman
+Coorg,7930,Yes,2,2,Short Trip,General,2,Yes,Yes,Yes,best selling holiday of 1 night in coorg
+Munnar,7840,Yes,3,5,Short Trip,General,3,Yes,Yes,Yes,exclusive kerala munnar an amazing vacation
+Coorg  Ooty,15250,Yes,5,2,Medium Trip,Honeymoon,2,Yes,Yes,Yes,super romantic coorg
+Goa,29900,Yes,6,5,Medium Trip,Honeymoon,3,Yes,Yes,Yes,goa sandy toes salty kisses
+Calangute,27600,Yes,4,4,Short Trip,Honeymoon,2,Yes,Yes,Yes,beachside romance goa
+New Delhi,6499,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,a delightful trip to delhi
+Ranthambore,10699,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,an utterly ravishing rajasthan
+Shillong  Cherrapunjee  Guwahati,25500,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,best selling meghalaya a rejuvenating experience
+Mussoorie  Dhanaulti,36093,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,mesmerizing uttarakhand summer special
+Auli,9000,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,amazing auli
+Cochin  Munnar  Thekkady  Alleppey,25080,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,exciting athirapally
+Leh  Nubra Valley  Kargil  Srinagar,44999,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,bestselling leh ladakh
+Cochin  Munnar  Thekkady  Alleppey,29567,Yes,7,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,ecstatic athirapally
+Goa,37000,Yes,7,5,Medium Trip,Honeymoon,5,Yes,Yes,Yes,goa 6 7
+Cochin,4480,Yes,2,5,Short Trip,Family,3,Yes,Yes,Yes,spellbinding cochin
+Chikmagalur,8722,Yes,2,2,Short Trip,General,2,Yes,Yes,Yes,relax recharge at chikmagalur
+Munnar  Thekkady  Alleppey  Kovalam,23999,Yes,7,5,Medium Trip,Honeymoon,3,Yes,Yes,Yes,blissful kerala
+Haridwar  Barkot  Uttarkashi  Sitapur  Badrinath,46000,Yes,11,2,Long Trip,General,2,Yes,Yes,Yes,spritual char dham yatra
+Coorg  Mysore,13500,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,discover our coorg 4 a memorable trip
+Mussoorie  Jim Corbett  Nainital,22000,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,discover our exquisite 5 6 mussoorie
+Dalhousie  Dharamshala,13909,Yes,4,4,Short Trip,Honeymoon,2,Yes,Yes,Yes,dalhousie dharamshala himachal
+Tirupati,8847,Yes,2,2,Short Trip,General,2,Yes,Yes,Yes,tirupati temple a sacred pilgrimage
+Srinagar,13500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,charismatic kashmir
+Gangtok  Darjeeling,16000,Yes,5,2,Medium Trip,General,2,Yes,Yes,Yes,exciting sikkim sightseeing
+Coorg,10369,Yes,2,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,lovely coorg
+Alleppey,4799,Yes,2,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,best selling alleppey a romantic getaway
+Udaipur,10000,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,special udaipur
+Shimla  Manali,13800,Yes,4,4,Short Trip,Honeymoon,2,Yes,Yes,Yes,book our himachal by cab enjoy immensely
+Mcleodganj  Dalhousie,13000,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,dharamshala mcleodganj dalhousie a wonderful vacation
+Ootacamund  Coorg  Mysore,23044,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,explore the beautiful karnataka
+Haridwar  Mussoorie  Ranikhet  Kausani  Nainital,27824,Yes,8,3,Long Trip,Family,3,Yes,Yes,Yes,refreshing uttarakhand
+Srinagar  Gulmarg  Pahalgam,20000,Yes,6,5,Medium Trip,Honeymoon,2,Yes,Yes,Yes,heavenly kashmir
+Candolim,9999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,dazzling goa
+Mussoorie  Rishikesh  Haridwar,21000,Yes,5,3,Medium Trip,Family,3,Yes,Yes,Yes,actionpacked mussoorie
+Darjeeling  Gangtok  Lachung,30000,Yes,6,4,Medium Trip,Family,3,Yes,Yes,Yes,idyllic sikkim gangtok darjeeling
+Goa,8499,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,a vacation in beautiful goa
+Goa,37500,Yes,6,5,Medium Trip,Honeymoon,3,Yes,Yes,Yes,summer in goa waterfalls islands your love
+Vaikom  Alleppey  Thekkady  Athirapally  Cherai,27600,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,an intimate rendezvous in athirapally
+Athirapally,4799,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,delightful athirapally
+Auli,11250,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,most exciting auli
+Leh  Nubra Valley  Pangong,22999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,discover the gems of leh
+Auli,13000,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,bestselling auli 4
+Srinagar  Gulmarg,14000,Yes,4,4,Short Trip,General,2,Yes,Yes,Yes,simply kashmir
+Chikmagalur,11407,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best chikmagalur sightseeing a memorable experience
+Jaipur,6000,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,jubilant jaipur sightseeing
+Pachmarhi,14000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,spectacular pachmarhi tours
+Dalhousie,12000,Yes,3,4,Short Trip,General,2,Yes,Yes,Yes,explore the wilders aspects of himachal
+Dehradun  Auli  Mussoorie  Dhanaulti,30450,Yes,8,3,Long Trip,Honeymoon,3,Yes,Yes,Yes,fascinating auli
+Leh  Nubra Valley  Turtuk Village,25999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,offbeat leh ladakh with turtuk
+Srinagar  Pahalgam  Gulmarg,21500,Yes,7,5,Medium Trip,Honeymoon,2,Yes,Yes,Yes,magical kashmir
+Rishikesh  Mussoorie,15094,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,exciting rishikesh
+Coorg  Ooty  Kodaikanal,24000,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,book this popular coorg 7 a cozy getaway
+Shimla  Manali  Dharamshala  Dalhousie  Amritsar,32500,Yes,10,4,Long Trip,Family,2,Yes,Yes,Yes,best 9 10 himachal a thrilling trip
+Dharamshala  Dalhousie,15500,Yes,5,4,Medium Trip,Family,2,Yes,Yes,Yes,heartwarming himachal
+Munnar  Alleppey,8400,Yes,3,5,Short Trip,General,3,Yes,Yes,Yes,best budgeted munnar alleppey a fun trip
+Auli,12500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,top auli holiday an exemplary experience in uttarakhand
+Guwahati,9000,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,alluring assam
+Kochi  Munnar  Thekkady  Alleppey  Kumarakom  Kovalam  Kanyakumari  Trivandrum,33228,Yes,9,5,Long Trip,Family,3,Yes,Yes,Yes,scenic kerala trip
+Calicut  Wayanad,8399,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,economical wayanad
+Rishikesh  Haridwar,7874,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,bestselling rishikesh haridwar
+Udaipur,13999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,delightful udaipur sightseeing
+Srinagar  Pahalgam  Gulmarg,25250,Yes,8,4,Long Trip,Honeymoon,2,Yes,Yes,Yes,charming kashmir
+Katra  Pahalgam  Srinagar  Gulmarg,30000,Yes,8,4,Long Trip,General,3,Yes,Yes,Yes,best of jammu kashmir summer special
+Goa,11500,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,bestselling goa an exciting vacation
+Manali  Kasol,10500,Yes,4,4,Short Trip,General,2,Yes,Yes,Yes,manalikasol himachal by cab
+Jaipur  Udaipur,13999,Yes,5,3,Medium Trip,Family,3,Yes,Yes,Yes,exciting jaipur udaipur
+Mumbai,17599,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,pocketfriendly night near mumbai a memorable trip
+Udaipur  Mount Abu,11999,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,amazing udaipur
+Pelling,15000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,wondrous pelling
+Darjeeling,22545,Yes,3,4,Short Trip,General,2,Yes,Yes,Yes,check out darjeeling holiday an adventurous getaway
+Goa,14999,Yes,3,5,Short Trip,General,3,Yes,Yes,Yes,funpacked goa weekend holiday south goa beaches
+Mumbai,9900,Yes,2,4,Short Trip,General,4,Yes,Yes,Yes,affordable mumbai a delighting vacay
+Calangute,14000,Yes,6,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,goa with island honeymooners delight
+Darjeeling,14967,Yes,4,4,Short Trip,General,2,Yes,Yes,Yes,enchanting darjeeling
+Coorg,14029,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,mostpicked karnataka
+New Delhi,3999,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,phenomenal delhi
+Madurai  Rameshwaram  Kanyakumari,18098,Yes,5,4,Medium Trip,General,4,Yes,Yes,Yes,wholesome rameshwaram an ideal
+Shillong,11500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,spectacular shillong a refreshing getaway with loved ones
+Auli,12999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,stunning auli
+Jaipur  Mandawa  Bikaner  Jaisalmer  Jodhpur  Udaipur  Pushkar,37999,Yes,11,5,Long Trip,General,2,Yes,Yes,Yes,explore the most awesome destinations of rajasthan
+Calangute  Goa,22999,Yes,5,5,Medium Trip,General,3,Yes,Yes,Yes,goa adventure grand island dudhsagar falls
+Shirdi,5719,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,best selling shirdi a spiritual getaway
+Ootacamund  Kodaikanal  Kodai,23461,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,fun frolic kodaikanal ooty
+Jim Corbett,5040,Yes,2,4,Short Trip,General,4,Yes,Yes,Yes,exciting jim corbett national park
+Udaipur  Mount Abu,6000,Yes,4,5,Short Trip,General,2,Yes,Yes,Yes,diligently crafted udaipur a regal experience
+Jamnagar  Dwarka  Veraval  Somnath,12000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,dwarka a memorable experience on your next trip
+Alleppey,7387,Yes,2,5,Short Trip,General,3,Yes,Yes,Yes,book our alleppey houseboat a romantic getaway
+Ooty,11589,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,top ooty a surreal holiday
+Jaisalmer  Bikaner,8000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,desert delight rajasthan
+Manali  Sarchu  Leh  Pangong  Nubra Valley  Kargil  Srinagar,63455,Yes,10,3,Long Trip,General,3,Yes,Yes,Yes,enigmatic leh ladakh enthusiastic travelers
+Dharamshala,15000,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,4 dharamshala a funfilled vacation
+Madurai  Rameshwaram  Kanyakumari  Kovalam,25920,Yes,6,5,Medium Trip,General,3,Yes,Yes,Yes,madurai rameshwaram await your exploration
+Alleppey,10078,Yes,3,5,Short Trip,General,3,Yes,Yes,Yes,plan a replenishing 2n 3d alleppey kerala a paradiscal holiday
+Jodhpur  Jaisalmer  Bikaner  Jaipur,21000,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,rajasthan 6
+Calangute,32800,Yes,6,4,Medium Trip,Family,2,Yes,Yes,Yes,best of goa exciting vacation
+Dehradun  Auli  Mussoorie  Dhanaulti,30450,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,best selling auli a refreshing break
+Gangtok  Lachen  Lachung  Kalimpong  Darjeeling,65587,Yes,8,4,Long Trip,General,3,Yes,Yes,Yes,adventurous sikkim kalimpong darjeeling
+New Delhi,3999,Yes,3,2,Short Trip,Family,2,Yes,Yes,Yes,exciting delhi
+Shillong  Cherrapunjee,15499,Yes,4,4,Short Trip,General,2,Yes,Yes,Yes,tempting north east
+Candolim,29324,Yes,4,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,riveting goa a romantic rendezvous in goa
+Mount Abu,4999,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,adventurous cherishable mount abu
+Jim Corbett,12900,Yes,3,4,Short Trip,General,2,Yes,Yes,Yes,best selling jim corbett a refreshing getaway
+Gangtok,40095,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,gangtok 4
+Shillong  Cherrapunjee,15499,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,mesmerizing meghalaya
+Jaipur,6000,Yes,3,5,Short Trip,General,2,Yes,Yes,Yes,exemplary jaipur a vibrant vacation
+Dwarka,9600,Yes,3,4,Short Trip,General,3,Yes,Yes,Yes,spend some spiritual time at dwarkadhish
+Rishikesh  Haridwar,9499,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,book the best rishikesh a filling vacation
+Goa,17500,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,goa 4
+Kaziranga  Shillong  Guwahati,18000,Yes,5,4,Medium Trip,General,2,Yes,Yes,Yes,bestselling north east tours an escape to nature
+Auli  Mussoorie,24936,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,a fascinating vacation in auli
+Gangtok  Lachen  Lachung,53397,Yes,6,4,Medium Trip,General,3,Yes,Yes,Yes,splendid sikkim gangtok lachen lachung an exciting
+Cochin,3973,Yes,2,5,Short Trip,General,3,Yes,Yes,Yes,spectacular cochin
+Calangute,12500,Yes,5,5,Medium Trip,General,3,Yes,Yes,Yes,marvellous goa a sunkissed vacation
+Mount Abu,8000,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,affordable mount abu
+Kochi  Munnar  Thekkady  Alleppey  Kovalam,57506,Yes,8,5,Long Trip,Honeymoon,3,Yes,Yes,Yes,kerala with ayurvedic massage
+Udaipur,12999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,delightful udaipur
+Mysore,7319,Yes,2,2,Short Trip,General,2,Yes,Yes,Yes,phenomenal travel magical mysore
+Candolim,36529,Yes,7,5,Medium Trip,Family,4,Yes,Yes,Yes,jumbo goa holiday
+Mussoorie  Dhanaulti  Jim Corbett  Kausani  Ranikhet  Nainital,37500,Yes,11,3,Long Trip,Family,3,Yes,Yes,Yes,delightful uttarakhand
+Gangtok  Lachen  Lachung  Pelling  Darjeeling,35000,Yes,8,4,Long Trip,General,3,Yes,Yes,Yes,exotic sikkim a mesmerising holiday
+Candolim,16099,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,best selling goa monsoon a refreshing vacay
+Srinagar  Pahalgam,13000,Yes,5,4,Medium Trip,General,2,Yes,Yes,Yes,amazing kashmir
+Kasol  Kheerganga  Tosh,22000,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,top selling budgeted kasol
+Jamnagar  Dwarka  Veraval  Diu,17590,Yes,5,4,Medium Trip,General,3,Yes,Yes,Yes,bestselling 4 5 gujarat a cherishable vacation
+Calangute,28750,Yes,6,5,Medium Trip,General,3,Yes,Yes,Yes,splendid goa island with dudhsagar falls
+Mysore,10369,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,mesmerizing mysore trip
+Dharamshala,15000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,best 4 exhilarating dharamshala
+Mussoorie  Haridwar  Jim Corbett  Nainital,20000,Yes,7,5,Medium Trip,Family,2,Yes,Yes,Yes,exemplary uttarakhand a memorable
+Gangtok  Lachen  Lachung  Pelling  Darjeeling,42300,Yes,10,4,Long Trip,General,2,Yes,Yes,Yes,choose our darjeeling gangtok an awestruck holiday
+Ahmedabad  Dwarka  Veraval  Diu  Sasan Gir,20999,Yes,7,3,Medium Trip,Family,3,Yes,Yes,Yes,6 7 gujarat a refreshing getaway
+Dwarka,9599,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,soulful dwarka gujarat
+Bhuj,21600,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,popular kutch
+Mussoorie  Dhanaulti,14999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,perfect mussoorie
+Guwahati  Kaziranga  Shillong,37000,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,admire the beautiful places in northeast india
+Dwarka  Veraval  Somnath,12400,Yes,4,4,Short Trip,General,3,Yes,Yes,Yes,explore our amazing 4 gujarat
+Bhalukpong  Dirang  Tawang  Bomdila,40100,Yes,7,2,Medium Trip,General,2,Yes,Yes,Yes,best selling 6 7 arunachal pradesh
+Mysore,10370,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best night mysore a reviving getaway
+Kochi  Munnar  Thekkady  Alleppey  Kovalam,25798,Yes,8,5,Long Trip,Family,3,Yes,Yes,Yes,charismatic kerala holiday
+Mahabaleshwar,12099,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,memorable mahabaleshwar 4
+Jaipur  Bikaner  Jaisalmer  Jodhpur,19198,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,riveting rajasthan sightseeing
+Munnar,8399,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,kerala
+Jim Corbett,12600,Yes,3,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,thrilling jim corbett national park
+Goa,9000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,splendid goa 4
+Leh  Pangong  Nubra Valley,26999,Yes,7,5,Medium Trip,Honeymoon,2,Yes,Yes,Yes,splendid ladakh
+Srinagar  Gulmarg,19500,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,infinitely romantic jammu kashmir
+Gangtok,26731,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,best selling holidays to sikkim with your loved ones
+Munnar  Alleppey,16103,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,south india
+Kodaikanal,21350,Yes,3,5,Short Trip,Honeymoon,5,Yes,Yes,Yes,fanciful kodaikanal
+Goa,17399,Yes,6,4,Medium Trip,Honeymoon,4,Yes,Yes,Yes,alluring goa
+Goa,21999,Yes,5,4,Medium Trip,Honeymoon,4,Yes,Yes,Yes,goa beachside
+Gangtok,74089,Yes,3,5,Short Trip,General,5,Yes,Yes,Yes,gangtok
+Shillong,17450,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,mesmerizing meghalaya
+Auli,13749,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,auli
+Darjeeling,24028,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,darjeeling 4
+Mussoorie,8500,Yes,3,4,Short Trip,General,3,Yes,Yes,Yes,most romantic mussoorie you your better half
+Munnar  Cochin,13436,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,a lovely in munnar
+Goa,13999,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,the perfect romantic goa
+Jaipur  Pushkar  Ranthambore,16000,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,exhilarating rajasthan
+Munnar  Thekkady  Cochin,15120,Yes,4,5,Short Trip,Honeymoon,3,Yes,Yes,Yes,striking thekkady kochi munnar
+Shimla  Manali  Dharamshala  Dalhousie  Khajjiar,35500,Yes,9,4,Long Trip,General,4,Yes,Yes,Yes,magical himachal trip mumbai
+Gangtok,22044,Yes,3,4,Short Trip,General,2,Yes,Yes,Yes,gorgeous gangtok
+Goa,9999,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,south goa rendezvous with nature
+Udaipur  Mount Abu,8399,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,romantic mount abu
+Srinagar,16500,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,srinagar gulmarg pahalgam
+Srinagar  Pahalgam,11984,Yes,4,4,Short Trip,Honeymoon,2,Yes,Yes,Yes,exotic kashmir
+Goa,8999,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,goa persons
+Cochin  Munnar,15599,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,an enjoyable kochi
+Mussoorie,14438,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,charming mussoorie
+Munnar  Alleppey,15599,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,captivating kerala
+Coorg,23789,Yes,3,5,Short Trip,Family,5,Yes,Yes,Yes,wonderful summer special to verdant coorg
+Kasol  Malana,11500,Yes,3,3,Short Trip,General,3,No,Yes,Yes,astounding to kasol
+Udaipur,7499,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,spectacular udaipur
+Shimla,5000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,shimla the gem in himachals crown
+Darjeeling  Gangtok,57073,Yes,6,4,Medium Trip,Family,3,Yes,Yes,Yes,funfilled gangtok darjeeling
+Mount Abu,16000,Yes,3,4,Short Trip,General,4,No,Yes,Yes,splendid mount abu summer festival
+Jaipur  Bikaner  Jaisalmer  Jodhpur  Udaipur,39999,Yes,9,4,Long Trip,Honeymoon,4,Yes,Yes,Yes,romantic rajasthan
+Kodaikanal,9394,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,kodaikanal 1 night an unforgettable experience
+Goa,14500,Yes,4,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,fascinating goa
+Goa,8499,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,goa
+Darjeeling,27020,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,best 2n3d sikkim a refreshing getaway
+Coorg,18910,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,splendid coorg
+Ooty,10736,Yes,2,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,ooty 1 night
+Darjeeling,22486,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,heavenly darjeeling sightseeing
+Shimla  Manali  Dharamshala  Dalhousie,38500,Yes,9,4,Long Trip,General,4,Yes,Yes,Yes,sensational himachal chennai
+Leh  Pangong  Nubra Valley  Kargil  Srinagar,47500,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,adventurous lehladakh
+Udaipur,6999,Yes,3,5,Short Trip,Family,3,Yes,Yes,Yes,a royal udaipur
+Udaipur,11500,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,rajasthan tourism honeymooners
+Shimla  Manali  Dharamshala  Dalhousie,33200,Yes,9,3,Long Trip,General,3,Yes,Yes,Yes,astonishing himachal bangalore
+Haridwar  Badrinath,8399,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,holy char dham badrinath
+Mussoorie,5774,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,best selling mussoorie getaways a refreshing break
+Puri,9540,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,a short sweet puri
+Shillong,9000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,scintillating shillong sightseeing
+Gangtok,28002,Yes,4,4,Short Trip,Family,2,Yes,Yes,Yes,sublime gangtok
+Haridwar  Barkot  Uttarkashi,9449,Yes,7,2,Medium Trip,General,2,Yes,Yes,Yes,religious char dham
+Munnar  Thekkady  Alleppey,20400,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,kerala houseboat trip 4 5
+Calangute,9999,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,lovely goa
+Kasol  Kheerganga,12000,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,magnificent kasol
+Leh  Nubra Valley  Pangong,24999,Yes,7,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,incredible ladakh
+Dharamshala,15000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,thrilling dharamshala
+Madurai  Rameshwaram  Kanyakumari  Kovalam,19834,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,an invigorating madurai sightseeing
+Kodaikanal,15250,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,delightful kodaikanal sightseeing
+Goa,19199,Yes,5,5,Medium Trip,General,5,Yes,Yes,Yes,exotic goa
+Gangtok  Lachen  Lachung  Darjeeling,32000,Yes,8,4,Long Trip,Honeymoon,2,Yes,Yes,Yes,ideal sikkim gangtok darjeeling
+Mahabaleshwar,9900,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best selling mahabaleshwar sightseeing encounters
+Ooty,12809,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,splendid ooty
+Goa,13799,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,a blissful goa
+Nainital  Ranikhet  Jim Corbett,28874,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,summer special uttarakhand
+Cochin,7038,Yes,2,3,Short Trip,Family,3,Yes,Yes,Yes,kochi trip incredible fun
+Goa,16500,Yes,4,5,Short Trip,Family,2,Yes,Yes,Yes,amazing goa forts adventure
+Udaipur  Mount Abu,9999,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,romantic mount abu
+Munnar  Thekkady  Kumarakom  Kochi,29760,Yes,6,5,Medium Trip,Honeymoon,3,Yes,Yes,Yes,kerala with houseboat stay
+Srinagar,15500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,kashmir
+Alleppey,7003,Yes,2,3,Short Trip,Family,3,Yes,Yes,Yes,astonishing alleppey
+Mussoorie,15093,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,spellbinding mussoorie
+Leh  Nubra Valley  Hunder,24999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,leh ladakh 6 trip an enthralling experience
+Kovalam,11640,Yes,3,5,Short Trip,Honeymoon,3,Yes,Yes,Yes,captivating kovalam
+Jodhpur  Jaisalmer,12499,Yes,4,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,fantastical rajasthan
+Gangtok  Pelling  Darjeeling,30000,Yes,6,4,Medium Trip,Family,3,Yes,Yes,Yes,mesmerizing sikkim darjeeling
+Nainital  Mukteshwar,15750,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,offbeat uttarakhand
+Lansdowne,8924,Yes,2,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,romantic lansdowne
+Port Blair  Havelock  Neil Island,26310,Yes,8,4,Long Trip,Honeymoon,2,Yes,Yes,Yes,exquisite andaman
+Shimla  Manali  Dharamshala  Dalhousie  Khajjiar,33200,Yes,9,4,Long Trip,General,4,Yes,Yes,Yes,alluring himachal ahmedabad
+Sasan Gir  Gir,11648,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,gorgeous gir
+Agra  New Delhi,8000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,amazing agra
+Gangtok  Kalimpong  Darjeeling,56982,Yes,7,4,Medium Trip,General,3,Yes,Yes,Yes,refreshing gangtok kalimpong darjeeling
+Leh  Hunder,41999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,engaging leh
+Madurai  Rameshwaram  Kanyakumari,15250,Yes,5,2,Medium Trip,General,2,Yes,Yes,Yes,rejuvenating rameshwaram
+Bhalukpong  Dirang  Tawang  Tezpur,37500,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,a mesmerizing tawang
+Kasol  Kheerganga  Tosh,15500,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,an amazing kasol kheerganga
+Shimla,15000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,rejuvenating summer special shimla
+Cochin  Munnar  Guruvayur,14076,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,nostalgic kochi
+Gangtok,22289,Yes,3,4,Short Trip,Family,2,Yes,Yes,Yes,lovable gangtok
+Ooty,11590,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,enjoyable tamil nadu
+Nainital,6300,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,best selling nainital getaways a refreshing break
+Cherrapunjee,11500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,a fantabulous cherrapunji trip
+Agra  New Delhi,8000,Yes,4,3,Short Trip,General,3,No,Yes,Yes,captivating delhi
+Srinagar,17700,Yes,2,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,soothing srinagar
+Goa,16000,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,fascinating goa
+Jaipur  Bikaner  Jaisalmer  Jodhpur  Udaipur,35000,Yes,9,3,Long Trip,Honeymoon,3,Yes,Yes,Yes,stunning rajasthan
+Wayanad,20154,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,weekend in keralavythiri with tree house stay
+Mahabaleshwar,21500,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,mahabaleshwar panchgani 4
+Alleppey,7390,Yes,2,5,Short Trip,General,3,Yes,Yes,Yes,amazing alleppey houseboat
+Gangtok  Lachen  Lachung  Pelling  Darjeeling,38000,Yes,10,4,Long Trip,Honeymoon,2,Yes,Yes,Yes,vibrant sikkim gangtok darjeeling
+Chikmagalur,14090,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best 2n 3d chikmagalur a mesmerizing experience
+Alleppey,9804,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,alluring alleppey
+Sariska,4500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,adventurous sariska
+Ranthambore,6500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,adventurous ranthambore
+Dharamshala,12500,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,adventurous dharamshala sightseeing
+Shillong,12498,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,magical meghalaya
+Shimla  Manali  Dharamsala  Dalhousie,22999,Yes,8,3,Long Trip,Honeymoon,3,Yes,Yes,Yes,heavenly himachal escapade
+Kumarakom  Alleppey  Kochi,10076,Yes,3,5,Short Trip,General,3,Yes,Yes,Yes,heavenly kumarakom alleppey
+Goa,13999,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,exhilarating goa
+Gangtok  Pelling  Darjeeling,50583,Yes,5,4,Medium Trip,Family,2,Yes,Yes,Yes,thrilling gangtok pelling darjeeling trip
+Leh  Nubra Valley  Pangong,29999,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,stunning leh
+New Delhi  Mandawa  Bikaner  Jaisalmer  Jodhpur  Ranakpur  Udaipur  Pushkar  Jaipur  Agra  Orchha  Khajuraho  Varanasi,60500,Yes,18,5,Long Trip,General,3,Yes,Yes,Yes,golden triangle with rajasthan madhya pradesh
+Munnar,10231,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,a pleasant in munnar
+Bhuj  Kutch,16100,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,ultra romantic rann of kutch
+Coorg  Mysore,14029,Yes,4,2,Short Trip,Honeymoon,2,Yes,Yes,Yes,memorable romantic coorg
+Coorg  Ooty  Kodaikanal,27006,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,a amid nature in kodaikanal
+Coorg,16469,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,romantic coorg
+Jaipur  Udaipur  Mount Abu,46000,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,mesmerizing mount abu
+Dalhousie,22463,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,surreal dalhousie
+Hyderabad,14090,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best selling hyderabad tours refreshing holidays
+Haridwar  Barkot  Uttarkashi  Sitapur  Badrinath  Srinagar Garhwal,55000,Yes,12,2,Long Trip,General,2,Yes,Yes,Yes,soulful char dham yatra
+Agra,5000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,alluring agra sightseeing
+Kasauli,15119,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,remarkable kasauli
+Nainital  Mukteshwar,13125,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,delightful nainital mukteshwar
+Athirapally,6695,Yes,2,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,delightful athirapally
+Agra  New Delhi,10000,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,lovely delhi
+Haridwar  Barkot  Uttarkashi,13650,Yes,7,2,Medium Trip,General,2,Yes,Yes,Yes,do dham yatra yumnotri gangotri
+Leh  Nubra Valley,18999,Yes,6,4,Medium Trip,Honeymoon,2,Yes,Yes,Yes,exotic ladakh
+Jodhpur  Jaisalmer,17499,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,majestic jaisalmer
+Shimla  Manali  Mcleodganj  Dalhousie,32800,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,invigorating himachal
+Bhalukpong  Dirang  Tawang  Bomdila,32500,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,have a fantastic tawang trip full of joy
+Kanyakumari,9394,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,topranked kanyakumari sightseeing a funfilled holiday
+Haridwar  Barkot  Uttarkashi  Sitapur  Badrinath,18900,Yes,11,2,Long Trip,General,2,Yes,Yes,Yes,spiritual char dham yatra
+Auli,13125,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,exhilarating auli
+Kasol,20000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best kasol 2n 3d a reviving getaway
+Leh  Nubra Valley  Pangong  Jispa  Kaza  Chandra Tal  Manali,57540,Yes,13,3,Long Trip,Honeymoon,3,Yes,Yes,Yes,sensational leh
+Shimla,12816,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,blissful shimla
+Mysore,12809,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,mysore a culturally rich city
+Ooty,15250,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,a revitalizing tamil nadu
+Leh  Nubra Valley  Pangong,20999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,leh ladakh 5 trip
+Rishikesh,6825,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,ravishing rishikesh
+Shillong,12500,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,mind blowing shillong
+Leh  Alchi  Pangong  Nubra Valley  Tsomoriri,39999,Yes,10,3,Long Trip,General,3,Yes,Yes,Yes,offbeat leh ladakh including tso moriri
+Jaisalmer  Bikaner,17499,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,alluring jaisalmer
+Srinagar  Kargil  Leh  Pangong  Nubra Valley,44999,Yes,8,4,Long Trip,Family,4,Yes,Yes,Yes,enchanting leh ladakh ex srinagar
+Guwahati,11499,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,guwahati trip
+Katra  Pahalgam  Srinagar  Gulmarg,23500,Yes,9,4,Long Trip,Honeymoon,2,Yes,Yes,Yes,romantic jammu kashmir
+Cochin  Munnar,12899,Yes,4,5,Short Trip,Family,3,Yes,Yes,Yes,enriching kochi munnar
+Dharamshala  Dalhousie,13600,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,divine dharamshala
+Munnar  Kumarakom,12092,Yes,4,5,Short Trip,General,3,Yes,Yes,Yes,kerala weekend special kumarakom backwaters munnar hills
+Jodhpur  Jaisalmer,10000,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,an enthralling jodhpur sightseeing
+Srinagar  Pahalgam  Gulmarg,22000,Yes,7,5,Medium Trip,Honeymoon,2,Yes,Yes,Yes,blissful kashmir
+Gangtok,27117,Yes,4,4,Short Trip,General,2,Yes,Yes,Yes,scenic gangtok
+Srinagar  Kargil  Leh  Nubra Valley  Pangong  Sarchu  Manali,62999,Yes,10,4,Long Trip,Family,2,Yes,Yes,Yes,breathtaking ladakh
+Jaipur,11999,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,mostexclusive jaipur 2n 3d
+Shimla  Sarahan  Chitkul  Narkanda,17000,Yes,5,3,Medium Trip,Family,3,Yes,Yes,Yes,a getaway to the hills of himachal
+Mount Abu,5000,Yes,2,3,Short Trip,Family,3,Yes,Yes,Yes,delightful mount abu
+Kochi  Munnar  Thekkady  Kovalam,20000,Yes,7,5,Medium Trip,General,3,Yes,Yes,Yes,kerala is a land of wonders
+Pelling,14875,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,bewitching pelling
+Amritsar,20000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,topselling amritsar a delightful trip
+Kovalam  Kanyakumari,11500,Yes,4,5,Short Trip,Family,3,Yes,Yes,Yes,exciting kanyakumarikovalam
+Srinagar,18000,Yes,2,4,Short Trip,General,4,Yes,Yes,Yes,elegant srinagar
+Dharamshala  Dalhousie  Amritsar,23400,Yes,6,3,Medium Trip,Family,3,Yes,Yes,Yes,idyllic dharamshala
+Kaziranga National Park,14000,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,adventurous assam
+Nainital  Ranikhet  Kausani,13650,Yes,4,2,Short Trip,Honeymoon,2,Yes,Yes,Yes,picturesque ranikhet
+Bhuj  Kutch,22087,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,gleeful rann of kutch
+Bhubaneshwar  Bhubaneswar,11700,Yes,3,4,Short Trip,General,2,Yes,Yes,Yes,vivid orissa
+Matheran  Lonavala  Khandala,14300,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,lonavala 4
+Manali,30239,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,4 5 manali
+Udupi,10735,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best udupi sightseeing a spiritual getaway
+Mysore  Bangalore,14030,Yes,2,4,Short Trip,General,4,Yes,Yes,Yes,topselling karnataka a memorable vacay
+Leh  Nubra Valley  Pangong  Tsomoriri,42999,Yes,9,3,Long Trip,Honeymoon,3,Yes,Yes,Yes,irresistible leh
+Bhuj,13846,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,explore the true tradition of gujarat
+Nainital  Almora  Kausani  Jim Corbett,30449,Yes,8,3,Long Trip,General,2,Yes,Yes,Yes,ultimate uttarakhand
+Bhubaneshwar  Puri,14000,Yes,5,4,Medium Trip,General,2,Yes,Yes,Yes,dynamic orissa
+Shimla,38015,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,intimate summer special shimla
+Bhalukpong  Dirang  Tawang  Bomdila,22500,Yes,6,3,Medium Trip,General,2,Yes,Yes,Yes,scintillating north east
+Ahmedabad  Dwarka  Veraval  Somnath,17741,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,best 4 5 dwarka a memorable trip
+New Delhi  Agra,12999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,delhi the heart of india
+Rameshwaram,11407,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,rameshwaram 1 night
+Dwarka  Somnath  Ahmedabad,15100,Yes,5,3,Medium Trip,Family,3,Yes,Yes,Yes,alluring gujarat
+Mysore,6710,Yes,2,2,Short Trip,General,2,Yes,Yes,Yes,mysore by volvo bus
+Chennai  Tirupati,13420,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,tempting tirupati
+Jim Corbett  Nainital,14999,Yes,4,5,Short Trip,General,2,Yes,Yes,Yes,uttarakhand a gem to be explored
+Shillong,12498,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,enchanting meghalaya
+Munnar,6999,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,munnar
+Calangute  Goa,17000,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,wonderful goa waterfalls monsoons beaches
+Guwahati,12500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,unique guwahati sightseeing
+Haridwar  Mussoorie,9975,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,an exhilarating haridwar mussoorie
+Shillong  Cherrapunjee  Guwahati,32500,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,spellbinding meghalaya
+Katra  Srinagar  Gulmarg  Pahalgam  Jammu,25500,Yes,7,3,Medium Trip,General,2,Yes,Yes,Yes,religious jammu kashmir
+Kasol  Kheerganga  Tosh,25632,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,phenomenal to kasol
+Katra  Pahalgam  Srinagar  Gulmarg,30450,Yes,10,3,Long Trip,Family,2,Yes,Yes,Yes,best of jammu kashmir
+Jim Corbett  Nainital,23099,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,budget friendly jim corbett
+Goa,13999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,best goa 5 trip a rememberable trip
+Jamnagar  Dwarka  Veraval  Sasan Gir  Diu,21299,Yes,6,4,Medium Trip,Family,3,Yes,Yes,Yes,vibrant gujarat
+Rameshwaram,12809,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,splendid rameshwaram
+Coorg  Ootacamund,16469,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,delightful ooty holiday
+Shillong  Cherrapunjee,15499,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,cheerful cherrapunji
+Udaipur  Kumbhalgarh  Chittorgarh,10500,Yes,5,5,Medium Trip,General,2,Yes,Yes,Yes,incredible rajasthan
+Rishikesh  Haridwar,7874,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,religious haridwar
+Goa,31200,Yes,6,4,Medium Trip,General,4,Yes,Yes,Yes,choose our best selling gorgeous goa plan 6
+Bhubaneshwar  Puri  Bhubaneswar,14000,Yes,5,4,Medium Trip,General,2,Yes,Yes,Yes,fantastic orissa
+Srinagar  Gulmarg  Sonmarg  Pahalgam,39500,Yes,9,3,Long Trip,Family,3,Yes,Yes,Yes,alluring kashmir
+Kaziranga  Bhalukpong  Dirang  Tawang  Bomdila,38499,Yes,8,2,Long Trip,General,2,Yes,Yes,Yes,exuberant arunachal pradesh
+Srinagar  Kargil  Leh  Chuchot Village  Nubra Valley  Pangong,47999,Yes,10,4,Long Trip,General,4,Yes,Yes,Yes,unique lehladakh with traditional homestay chuchot
+Bhalukpong  Dirang  Tawang  Bomdila  Tezpur,35499,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,captivating tawang
+Pelling,14875,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,stunning pelling
+Port Blair,22850,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,best 6 port blair a reviving getaway
+Dwarka  Veraval  Ahmedabad,20862,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,breathtaking dwarka sightseeing
+Munnar  Thekkady  Alleppey,18500,Yes,6,5,Medium Trip,Family,3,Yes,Yes,Yes,delightful munnar thekkady kerala
+Mussoorie  Rishikesh  Haridwar,44625,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,exciting mussoorie
+Pahalgam  Srinagar  Gulmarg,30500,Yes,8,3,Long Trip,Family,2,Yes,Yes,Yes,premium kashmir
+Shillong,16499,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,an enjoyable shillong trip
+Rishikesh  Haridwar,10500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,exciting haridwar rishikesh
+Guwahati,12500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,spellbinding guwahati
+Dimapur  Kohima,42500,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,excellent nagaland
+Agra  New Delhi  Amritsar,46999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,best golden triangle with amritsar a reviving getaway
+Udaipur  Mount Abu,15000,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,udaipur mount abu 4 5
+Gangtok  Lachen  Lachung  Darjeeling,56948,Yes,8,2,Long Trip,General,2,Yes,Yes,Yes,explore gangtok north sikkim
+Shillong  Cherrapunjee  Guwahati,14500,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,northeast 4 5
+Shimla  New Delhi,24999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,shimla 4 5
+Ooty,15433,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,ooty by volvo bus
+Leh  Hunder  Pangong,35999,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,ladakh 7 8
+Alleppey,7200,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,thrilling nehru trophy boat race
+Coorg,21350,Yes,3,5,Short Trip,General,5,Yes,Yes,Yes,karnataka a spellbinding experience
+Alleppey,6930,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,alleppey 1 night
+Manali,10999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,stupendous manali independence day
+Munnar  Thekkady  Alleppey  Cochin,18127,Yes,6,4,Medium Trip,General,4,Yes,Yes,Yes,a voyage into serenity kerala
+Ooty  Kodaikanal,20129,Yes,6,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,invigorating karnataka
+Munnar  Alleppey  Kovalam,15116,Yes,6,5,Medium Trip,Family,3,Yes,Yes,Yes,joyous kerala
+Munnar  Alleppey,11159,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,wonderful kerala
+Cochin  Munnar  Thekkady  Alleppey,20000,Yes,7,5,Medium Trip,Family,3,Yes,Yes,Yes,picture perfect trip of kerala
+Kovalam  Kumarakom,15809,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,kumarakom houseboat
+Munnar  Thekkady  Alleppey,17000,Yes,5,3,Medium Trip,Honeymoon,3,Yes,Yes,Yes,paradisiacal escape to kerala
+Lansdowne,6300,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,lansdowne the perfect retreat
+Rameshwaram,14090,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,rameshwaram sightseeing
+Munnar,6999,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,munnar local
+Lansdowne,8925,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,spellbinding lansdowne
+Agra  Jaipur  New Delhi,15999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,golden triangle special offer trip
+Ooty  Coorg,34160,Yes,6,4,Medium Trip,Family,4,Yes,Yes,Yes,spellbinding coorg
+New Delhi  Agra  Jaipur,108000,Yes,6,5,Medium Trip,General,5,Yes,Yes,Yes,golden triangle 5 star
+Ooty,16469,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,mesmerizing ooty
+Port Blair,17210,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,port blair city
+Gangtok  Lachen  Lachung,52532,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,sikkim adventurous
+Goa,8400,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,splendid goa
+Coorg  Ooty  Kodaikanal,27449,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,joyous kodaikanal
+Darjeeling  Gangtok,58234,Yes,6,4,Medium Trip,Family,2,Yes,Yes,Yes,scintillating northeast
+Dehradun  Auli  Mussoorie  Dhanaulti,40950,Yes,8,3,Long Trip,Family,3,Yes,Yes,Yes,enchanting mussoorie
+Munnar  Thekkady  Alleppey  Kovalam,17780,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,fully explore gods own country
+Gangtok,75046,Yes,3,5,Short Trip,General,5,Yes,Yes,Yes,gangtok in august
+Cochin  Kumarakom  Kovalam,13485,Yes,5,5,Medium Trip,Family,3,Yes,Yes,Yes,superfun holiday in kovalam kerala
+POKHARA  Kathmandu  Sauraha  Gorakhpur,28000,Yes,7,3,Medium Trip,Family,3,Yes,Yes,Yes,nepal 6 7
+Gangtok  Darjeeling,57529,Yes,5,4,Medium Trip,General,4,Yes,Yes,Yes,sikkim 4 5
+Manali  Jispa  Leh  Nubra Valley  Pangong,44999,Yes,10,3,Long Trip,General,3,Yes,Yes,Yes,leh ladakh road trip
+Lansdowne,8924,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,lansdowne
+New Delhi  Agra  Ranthambore  Jaipur,42000,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,rajasthan 7 8
+Shimla  Manali,34560,Yes,6,3,Medium Trip,Family,3,Yes,Yes,Yes,an enjoyable himachal trip
+Shimla  Manali  Dharamshala  Dalhousie  Khajjiar,29144,Yes,9,4,Long Trip,General,4,Yes,Yes,Yes,divine himachal trip delhi
+Gangtok  Darjeeling,39047,Yes,6,4,Medium Trip,General,4,Yes,Yes,Yes,darjeeling 5 6
+Manali,31680,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,romantic manali
+Munnar,7998,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,an enjoyable munnar trip
+Tirupati,11407,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,bestselling tirupati 1 day a soulful holiday
+Port Blair  Havelock,15497,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,andaman 4
+Munnar  Kovalam,11196,Yes,5,5,Medium Trip,Family,3,Yes,Yes,Yes,captivating munnar kovalam
+Mussoorie  Rishikesh  Haridwar,14700,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,astounding uttarakhand 4 5
+Kovalam  Kumarakom,13484,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,kovalam kumarakom houseboat
+Goa,9999,Yes,3,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,ecstatic goa
+Pahalgam  Gulmarg  Srinagar,29000,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,jammu kashmir special
+Dharamshala,19872,Yes,4,2,Short Trip,General,2,Yes,Yes,Yes,enchanting dharamshala
+Shimla,23443,Yes,5,2,Medium Trip,General,2,Yes,Yes,Yes,a rejuvenating escape to shimla
+Lansdowne,6824,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,relaxing weekend lansdowne diaries
+Athirapally  Munnar  Alleppey  Kovalam,25110,Yes,8,3,Long Trip,Honeymoon,3,Yes,Yes,Yes,romantic athirapally with houseboat
+Gangtok,36027,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,south sikkim
+Port Blair  Havelock Island  Neil Island,23310,Yes,8,3,Long Trip,General,3,Yes,Yes,Yes,andaman a tropical getaway
+Mahabalipuram,11407,Yes,2,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,chennai 1 night
+New Delhi  Agra  Jaipur,17000,Yes,6,4,Medium Trip,General,4,Yes,Yes,Yes,delightful delhi
+Jim Corbett  Nainital,11499,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,best selling nainital holidays a memorable experience
+Kodaikanal,15250,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,holiday of alluring kodaikanal
+Udaipur  Mount Abu,10000,Yes,4,3,Short Trip,Family,3,Yes,Yes,Yes,charismatic mount abu
+Manali,9500,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,kullu manali volvo by volvo bus
+Coorg  Ooty,13999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,amazing karnataka
+Mahabaleshwar,21500,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,mahabaleshwar panchgani sightseeing
+Leh  Hunder  Pangong,29998,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,ladakh 6 7
+Gangtok,54041,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,gangtok 4 5
+Darjeeling  Gangtok,53287,Yes,6,3,Medium Trip,Family,3,Yes,Yes,Yes,darjeeling gangtok 6
+Kodaikanal,17689,Yes,3,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,whimsical to kodaikanal
+Manali,10440,Yes,4,2,Short Trip,Family,2,Yes,Yes,Yes,idyllic manali
+Ooty,20129,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,a simple serene tamil nadu
+Goa,10199,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,goa 4 persons
+Srinagar  Sonmarg,42000,Yes,5,4,Medium Trip,Family,4,Yes,Yes,Yes,heavenly jammu kashmir
+Munnar,7998,Yes,3,3,Short Trip,Family,3,Yes,Yes,Yes,marvelous munnar
+Coorg  Bangalore,14762,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,south india budget
+Srinagar  Kargil  Leh  Nubra Valley,31999,Yes,8,4,Long Trip,Family,2,Yes,Yes,Yes,thrilling leh ladakh
+Shimla  Manali,16999,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,shimla manali by volvo bus
+Jaipur  Pushkar  Ranthambore,26000,Yes,6,4,Medium Trip,Family,4,Yes,Yes,Yes,enchanting rajasthan
+Leh  Pangong  Ladakh,18999,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,ladakh 4
+Gangtok,26731,Yes,4,4,Short Trip,General,4,Yes,Yes,Yes,gangtok night 4
+Lansdowne,6300,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,lovely lansdowne
+Munnar  Alleppey,12836,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,marvelous voyage to munnar
+Kovalam  Kanyakumari,9797,Yes,4,5,Short Trip,Honeymoon,3,Yes,Yes,Yes,scintillating kanyakumarikovalam
+Port Blair  Havelock,14265,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best andaman a memorable experience
+Munnar  Thekkady  Alleppey  Kovalam,19728,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,kerala 6 7
+Gangtok,22017,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,best selling gangtok getaways a refreshing break
+Shimla,15839,Yes,4,4,Short Trip,Family,4,Yes,Yes,Yes,ecstatic shimla
+Coorg,16499,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,south weekend trip
+Lansdowne,4725,Yes,2,4,Short Trip,Family,4,Yes,Yes,Yes,perfect to lansdowne with
+Rameshwaram,11590,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,enthralling rameshwaram
+Ranikhet,6825,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,refreshing ranikhet
+Chopta,6299,Yes,2,2,Short Trip,General,2,Yes,Yes,Yes,chopta tungnath chandrashila camping
+Auli,12600,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,auli night 4
+Shimla,9500,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,himachal
+Munnar  Alleppey,10800,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,dazzling kerala trip bangalore
+Manali,11499,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,dive into the serenity of manali
+Leh  Nubra Valley  Pangong,24498,Yes,7,4,Medium Trip,General,3,Yes,Yes,Yes,riveting ladakh
+Leh  Nubra Valley  Pangong,24999,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,4 5 ladakh
+Haridwar  Barkot  Uttarkashi  Sitapur  Badrinath  Srinagar Garhwal,23099,Yes,12,2,Long Trip,General,2,Yes,Yes,Yes,divine char dham
+Shimla  Narkanda  Sangla  Kalpa  Tabo  Kaza  Chandra Tal,44595,Yes,9,3,Long Trip,General,3,Yes,Yes,Yes,spiti valley road trip
+Alleppey,15172,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,enjoying the vibes at alleppey
+Gangtok  Lachen  Lachung  Darjeeling,56948,Yes,8,2,Long Trip,General,2,Yes,Yes,Yes,memorable holiday to north sikkim
+Munnar  Thekkady  Kovalam,14880,Yes,6,5,Medium Trip,General,3,Yes,Yes,Yes,joyous munnar kovalam
+Gangtok  Kalimpong  Darjeeling,49137,Yes,6,2,Medium Trip,Family,2,Yes,Yes,Yes,gangtok kalimpong darjeeling
+Ooty  Coorg  Mysore  Bangalore,30194,Yes,6,4,Medium Trip,General,4,Yes,Yes,Yes,south india sightseeing
+Shimla,34848,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,special shimla
+Ooty  Mysore,18910,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,mystical mysore sightseeing
+Ahmedabad  Dwarka  Veraval  Diu  Sasan Gir,25700,Yes,7,3,Medium Trip,General,3,Yes,Yes,Yes,gujarat 6 7
+Chopta,5250,Yes,2,2,Short Trip,General,2,Yes,Yes,Yes,best chopta tungnath chandrashila a thrilling getaway
+Gangtok  Darjeeling,109212,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,sikkim darjeeling gangtok trip
+Gangtok  Lachen  Lachung  Darjeeling,56948,Yes,8,2,Long Trip,General,2,Yes,Yes,Yes,sikkim with gurudongmar lake
+Nainital,8400,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,nainital
+Ooty,15250,Yes,4,3,Short Trip,General,3,Yes,Yes,Yes,mesmerising ooty sightseeing
+Ooty  Coonoor,10736,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,ooty 1 night
+Coorg,9394,Yes,2,3,Short Trip,General,3,Yes,Yes,Yes,coorg 1 day
+Panchgani,10500,Yes,3,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,panchgani
+Munnar  Thekkady  Alleppey,13642,Yes,5,3,Medium Trip,General,3,Yes,Yes,Yes,charismatic kerala trip mumbai
+Agra  New Delhi  Varanasi,18499,Yes,6,3,Medium Trip,General,3,Yes,Yes,Yes,golden triangle with varanasi
+Pondicherry,14090,Yes,3,2,Short Trip,General,2,Yes,Yes,Yes,pondicherry sightseeing
+Dharamshala,19007,Yes,4,3,Short Trip,Honeymoon,3,Yes,Yes,Yes,incredible dharamshala
+Mussoorie,12600,Yes,3,3,Short Trip,General,3,Yes,Yes,Yes,mussoorie
+Lansdowne,11550,Yes,2,4,Short Trip,Honeymoon,4,Yes,Yes,Yes,blissful lansdowne
+Jim Corbett,10500,Yes,3,4,Short Trip,General,4,Yes,Yes,Yes,head out on a thrillseeking holiday in jim corbett
